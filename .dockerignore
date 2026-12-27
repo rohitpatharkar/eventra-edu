@@ -1,0 +1,16 @@
+.git
+.gitignore
+__pycache__
+*.py[cod]
+.venv
+venv
+env
+eventra.db
+*.db-journal
+.env
+.streamlit/secrets.toml
+.vscode
+.idea
+*.md
+share_live.bat
+test_eventra.py
